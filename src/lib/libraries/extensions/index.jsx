@@ -1325,7 +1325,7 @@ export default [
         iconURL: unihikerIconURL,
         insetIconURL: unihikerInsetIconURL,
         description: <FormattedMessage
-            defaultMessage="接入行空板M10，需要提前安装好乐派运行环境"
+            defaultMessage="接入行空板M10，需要烧录乐派专用系统"
             description="Description for the 'lepiUnihiker' extension"
             id="gui.extension.lepiUnihiker.description"
         />,
