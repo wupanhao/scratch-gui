@@ -88,7 +88,7 @@ import handDetectInsetIconURL from './lepi-banbao-v1/small/手势识别.png';
 import colorDetectIconURL from './lepi-banbao-v1/big/颜色识别.png';
 import colorDetectInsetIconURL from './lepi-banbao-v1/small/颜色识别.png';
 
-import generalAIInsetIconURL from './lepi-banbao-v1/small/通用AI.png';
+// import generalAIInsetIconURL from './lepi-banbao-v1/small/通用AI.png';
 
 import faceRecognizeIconURL from './lepi-banbao-v1/big/人脸识别.png';
 import localFaceDetectionIconURL from './lepi-banbao-v1/big/人脸识别2.png';
@@ -162,7 +162,7 @@ import learningMachineAudioInsetIconURL from './lepi-banbao-v1/small/机器学�
 import learningMachinePoseIconURL from './lepi-banbao-v1/big/机器学习-姿态.png';
 import learningMachinePoseInsetIconURL from './lepi-banbao-v1/small/机器学习-姿态.png';
 
-import learningMachineHandIconURL from './lepi-banbao-v1/big/机器学习-手势.png';
+import learningMachineHandIconURL from './lepi-banbao-v1/big/机器学习-手势2.jpg';
 import learningMachineHandInsetIconURL from './lepi-banbao-v1/small/机器学习-手势.png';
 
 import barcodeScannerIconURL from './lepi-banbao-v1/big/二维码扫描.png';

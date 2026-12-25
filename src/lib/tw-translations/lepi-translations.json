@@ -1259,7 +1259,7 @@
             "message": "速度"
         },
         "lepi.startAudioPredict": {
-            "message": "开始音频分类,间隔[GAP]秒,持续[DURATION]秒"
+            "message": "开始音频分类"
         },
         "lepi.startRecording": {
             "message": "开始录音"
@@ -2428,7 +2428,7 @@
             "message": "speed"
         },
         "lepi.startAudioPredict": {
-            "message": "start audio prediction, gap [GAP]s, duration [DURATION]s"
+            "message": "start audio prediction"
         },
         "lepi.startRecording": {
             "message": "start recording"

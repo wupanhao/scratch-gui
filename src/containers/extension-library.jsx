@@ -5,21 +5,21 @@ import VM from 'scratch-vm';
 import {defineMessages, injectIntl, intlShape} from 'react-intl';
 import log from '../lib/log';
 
-import extensionLibraryContent, {
-    galleryError,
-    galleryLoading,
-    galleryMore
-} from '../lib/libraries/extensions/index.jsx';
-import extensionTags from '../lib/libraries/tw-extension-tags';
-import extensionData from '../lib/libraries/extensions/extension.json'
-
 // import extensionLibraryContent, {
 //     galleryError,
 //     galleryLoading,
 //     galleryMore
-// } from '../lib/libraries/extensions/index-hlj.jsx';
-// import extensionTags from '../lib/libraries/tw-extension-tags-hlj';
-// import extensionData from '../lib/libraries/extensions/extension-hlj.json'
+// } from '../lib/libraries/extensions/index.jsx';
+// import extensionTags from '../lib/libraries/tw-extension-tags';
+// import extensionData from '../lib/libraries/extensions/extension.json'
+
+import extensionLibraryContent, {
+    galleryError,
+    galleryLoading,
+    galleryMore
+} from '../lib/libraries/extensions/index-hlj.jsx';
+import extensionTags from '../lib/libraries/tw-extension-tags-hlj';
+import extensionData from '../lib/libraries/extensions/extension-hlj.json'
 
 import LibraryComponent from '../components/library/library.jsx';
 import extensionIcon from '../components/action-menu/icon--sprite.svg';
@@ -292,7 +292,7 @@ class ExtensionLibrary extends React.PureComponent {
         let library = null;
         if (this.state.gallery || this.state.galleryError || this.state.galleryTimedOut) {
             library = extensionLibraryContent.map(toLibraryItem);
-            library.push('---');
+            // library.push('---');
             if (this.state.gallery) {
                 // library.push(toLibraryItem(galleryMore));
                 const locale = this.props.intl.locale;
